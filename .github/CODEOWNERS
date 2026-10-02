@@ -2,21 +2,22 @@
 # (개인 GitHub 계정이 아직 연결되지 않아 팀 단위로 운영, 추후 10번 문서 확정 시 세분화)
 
 # 공통 레이어 — 서주원(BE팀장) 승인 필수
-/src/common/   @EuljiBridge/leads
-/src/infra/    @EuljiBridge/leads
-/.github/      @EuljiBridge/leads
+/src/main/java/com/euljibridge/server/common/   @EuljiBridge/leads
+/src/main/resources/db/migration/               @EuljiBridge/leads
+/build.gradle                                   @EuljiBridge/leads
+/.github/                                       @EuljiBridge/leads
 
-# 파드별 도메인 (파드 사수가 코드오너)
-/src/modules/auth/          @EuljiBridge/pod-auth
-/src/modules/community/     @EuljiBridge/pod-community
-/src/modules/notification/  @EuljiBridge/pod-community
-/src/modules/mentorship/    @EuljiBridge/pod-mentoring
-/src/modules/directory/     @EuljiBridge/pod-directory
-/src/modules/job/           @EuljiBridge/pod-directory
-/src/modules/user/          @EuljiBridge/pod-directory
-/src/modules/admin/         @EuljiBridge/pod-admin
-/src/modules/leave/         @EuljiBridge/pod-admin
-/src/modules/study/         @EuljiBridge/pod-admin
+# 파드별 도메인 패키지 (파드 사수가 코드오너)
+/src/main/java/com/euljibridge/server/modules/auth/          @EuljiBridge/pod-auth
+/src/main/java/com/euljibridge/server/modules/community/     @EuljiBridge/pod-community
+/src/main/java/com/euljibridge/server/modules/notification/  @EuljiBridge/pod-community
+/src/main/java/com/euljibridge/server/modules/mentorship/    @EuljiBridge/pod-mentoring
+/src/main/java/com/euljibridge/server/modules/directory/     @EuljiBridge/pod-directory
+/src/main/java/com/euljibridge/server/modules/job/           @EuljiBridge/pod-directory
+/src/main/java/com/euljibridge/server/modules/user/          @EuljiBridge/pod-directory
+/src/main/java/com/euljibridge/server/modules/admin/         @EuljiBridge/pod-admin
+/src/main/java/com/euljibridge/server/modules/leave/         @EuljiBridge/pod-admin
+/src/main/java/com/euljibridge/server/modules/study/         @EuljiBridge/pod-admin
 
 # 기본값
 *   @EuljiBridge/team-be
