@@ -1,9 +1,19 @@
-node_modules/
-dist/
+# Gradle
+.gradle/
 build/
-.env
-.env.local
-.env.*.local
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+out/
+.vscode/
+
+# Spring Boot
 *.log
+application-local.yml
+application-local.properties
+.env
+
+# OS
 .DS_Store
-coverage/
